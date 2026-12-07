@@ -1,7 +1,18 @@
 [
   {
     "id": 1,
-    "name": "Видеокарта",
-    "price": 50000
+    "name": "Видеокарта Gigabyte GeForce RTX 4070",
+    "price": 59990,
+    "image": "https://c.dns-shop.ru/thumb/st1/fit/500/500/a3215b2d5a8e2f01175a19195e242a83/1a2d9e1d0b2d3b0b0c2d8a2f2b4f6e6d.jpg",
+    "link": "https://www.dns-shop.ru/product/...",
+    "description": "12 ГБ GDDR6X, отличный выбор для игр в 2K."
+  },
+  {
+    "id": 2,
+    "name": "Процессор AMD Ryzen 5 5600X",
+    "price": 14500,
+    "image": "https://c.dns-shop.ru/thumb/st1/fit/500/500/a3f8e6a5c9e8f1e2d3c4b5a697886950/1a2d9e1d0b2d3b0b0c2d8a2f2b4f6e6d.jpg",
+    "link": "https://www.dns-shop.ru/product/...",
+    "description": "6 ядер, 12 потоков. Лучший бюджетный процессор."
   }
 ]
