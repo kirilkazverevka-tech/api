@@ -1,18 +1,28 @@
-
 import json
 import random
 import time
 
-def fetch_prices():
-    return [
-        {"id": 1, "name": "Видеокарта GeForce RTX 4070", "price": random.randint(50000, 60000), "inStock": True},
-        {"id": 2, "name": "Процессор Intel Core i7", "price": random.randint(30000, 40000), "inStock": True}
-    ]
+def update_prices():
+    file_path = 'products.json'
+    
+    try:
+        with open(file_path, 'r', encoding='utf-8') as f:
+            products = json.load(f)
+            
+        for product in products:
+            current_price = product.get('price', 10000)
+            new_price = random.randint(int(current_price * 0.95), int(current_price * 1.05))
+            product['price'] = new_price
+            
+        with open(file_path, 'w', encoding='utf-8') as f:
+            json.dump(products, f, ensure_ascii=False, indent=2)
+            
+        print(f"Цены успешно обновлены: {time.ctime()}")
+        
+    except FileNotFoundError:
+        print("Ошибка: файл products.json не найден!")
+    except Exception as e:
+        print(f"Произошла ошибка: {e}")
 
 if __name__ == "__main__":
-    new_data = fetch_prices()
-    
-    with open('products.json', 'w', encoding='utf-8') as f:
-        json.dump(new_data, f, ensure_ascii=False, indent=2)
-    
-    print(f"Данные обновлены: {time.ctime()}")
+    update_prices()
