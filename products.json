@@ -1,14 +1,18 @@
 [
   {
     "id": 1,
-    "name": "Видеокарта GeForce RTX 4070",
-    "price": 51609,
-    "inStock": true
+    "name": "Видеокарта Gigabyte GeForce RTX 4070",
+    "price": 59990,
+    "image": "https://ir.ozone.ru/s3/multimedia-1-2/c1000/7440912758.jpg",
+    "link": "https://www.dns-shop.ru/",
+    "description": "12 ГБ GDDR6X, отличный выбор для игр в 2K."
   },
   {
     "id": 2,
-    "name": "Процессор Intel Core i7",
-    "price": 32280,
-    "inStock": true
+    "name": "Процессор AMD Ryzen 5 5600X",
+    "price": 14500,
+    "image": "https://ir.ozone.ru/s3/multimedia-1-8/c1000/7213708196.jpg",
+    "link": "https://www.dns-shop.ru/",
+    "description": "6 ядер, 12 потоков. Лучший бюджетный процессор."
   }
 ]
